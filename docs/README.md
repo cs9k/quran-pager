@@ -4,18 +4,18 @@ This folder contains the static launch page for Quran Pager. The app preview on 
 
 ## Preview
 
-Open `site/index.html` directly in a browser, or serve the folder with any static file server:
+Open `docs/index.html` directly in a browser, or serve the folder with any static file server:
 
 ```powershell
-python -m http.server 8080 -d site
+python -m http.server 8080 -d docs
 ```
 
 Then open `http://localhost:8080`.
 
 ## Deploy
 
-The page has no build step. It can be published from `site/` through GitHub Pages, Netlify, Cloudflare Pages, or any static host.
+The page has no build step. It can be published from `docs/` through GitHub Pages, Netlify, Cloudflare Pages, or any static host.
 
-The GitHub URL currently points to the placeholder repository:
+GitHub repository:
 
-`https://github.com/cafer-sahin/quran-pager`
+`https://github.com/cs9k/quran-pager`

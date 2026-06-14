@@ -22,9 +22,6 @@ const demo = {
   themeToggle: document.querySelector("#demoThemeToggle")
 };
 
-const siteThemeQuery = window.matchMedia("(prefers-color-scheme: dark)");
-let manualTheme = false;
-
 function firstWords(text, count = 2) {
   return text.trim().split(/\s+/).slice(0, count).join(" ");
 }
@@ -33,10 +30,6 @@ function wrapAyah(value) {
   if (value < 1) return 7;
   if (value > 7) return 1;
   return value;
-}
-
-function oppositeSiteTheme() {
-  return siteThemeQuery.matches ? "light" : "dark";
 }
 
 function setDemoTheme(theme) {
@@ -86,15 +79,8 @@ demo.copy.addEventListener("click", async () => {
 });
 
 demo.themeToggle.addEventListener("click", () => {
-  manualTheme = true;
   setDemoTheme(demo.app.dataset.theme === "dark" ? "light" : "dark");
 });
 
-siteThemeQuery.addEventListener("change", () => {
-  if (!manualTheme) {
-    setDemoTheme(oppositeSiteTheme());
-  }
-});
-
-setDemoTheme(oppositeSiteTheme());
+setDemoTheme("light");
 renderDemo();

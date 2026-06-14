@@ -32,15 +32,7 @@ Push a tag like `v0.1.0` to GitHub to trigger `.github/workflows/release.yml`. T
 
 ## Landing Page
 
-The static landing page lives in `site/`. Open `site/index.html` directly in a browser, or serve it with:
-
-```powershell
-python -m http.server 8080 -d site
-```
-
-The current GitHub link is a placeholder until the public repository exists:
-
-`https://github.com/cafer-sahin/quran-pager`
+The static landing page lives in `docs/`. and is served vie github pages
 
 ## MVP Features
 
