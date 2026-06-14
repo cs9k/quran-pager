@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quran Pager Options</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="settings-window" data-theme="light">
+      <header class="titlebar settings-titlebar">
+        <div class="drag-region">
+          <span class="status-dot"></span>
+          <span class="title">Options</span>
+        </div>
+        <button id="settingsMinimizeButton" class="icon-button" title="Minimize" aria-label="Minimize">-</button>
+        <button id="settingsCloseButton" class="icon-button close" title="Close" aria-label="Close">x</button>
+      </header>
+
+      <section class="settings-list">
+        <label class="settings-control">
+          <span>Font size</span>
+          <input id="fontSize" type="range" min="24" max="52" step="1" />
+        </label>
+
+        <label class="settings-row">
+          <span>Always on top</span>
+          <input id="alwaysOnTop" type="checkbox" />
+        </label>
+
+        <label class="settings-row">
+          <span>Dark mode</span>
+          <input id="darkMode" type="checkbox" />
+        </label>
+      </section>
+    </main>
+
+    <script src="./settings.js"></script>
+  </body>
+</html>

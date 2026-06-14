@@ -1,0 +1,28 @@
+# Dependencies and local package manager state
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build output
+dist/
+release/
+out/
+
+# Local vendored runtime used for development only
+vendor/
+
+# Local Electron/user/runtime artifacts
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Editor and OS files
+.vscode/
+.idea/
+
+# Python cache from data utilities
+__pycache__/
+*.pyc
+PRODUCT_PROMPT.md

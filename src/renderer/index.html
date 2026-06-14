@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quran Pager</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-theme="light">
+      <header class="titlebar">
+        <div class="drag-region">
+          <span class="status-dot"></span>
+          <span class="title">Quran Pager</span>
+        </div>
+        <button id="minimizeButton" class="icon-button" title="Minimize" aria-label="Minimize">-</button>
+        <button id="closeButton" class="icon-button close" title="Close" aria-label="Close">x</button>
+      </header>
+
+      <section class="selector-strip">
+        <select id="surahSelect" class="ghost-select" aria-label="Surah"></select>
+        <select id="ayahSelect" class="ghost-select ayah-select" aria-label="Ayah"></select>
+        <span id="ayahCount" class="ayah-count"></span>
+        <button id="firstAyahButton" class="first-ayah-button" title="Back to first ayah" aria-label="Back to first ayah">1</button>
+      </section>
+
+      <div class="progress-track" aria-hidden="true">
+        <div id="surahProgress" class="progress-fill"></div>
+      </div>
+
+      <section class="reader-layout">
+        <button id="previousButton" class="side-arrow" title="Previous ayah" aria-label="Previous ayah">&lt;</button>
+        <article id="readerCard" class="reader-card">
+          <div id="ayahText" class="ayah-text" dir="rtl" lang="ar">
+            <span id="ayahContent" class="ayah-content"></span>
+            <span id="nextPreview" class="next-preview"></span>
+          </div>
+          <div class="metadata-row">
+            <div id="metadata" class="metadata"></div>
+            <button id="copyButton" class="metadata-button">Copy</button>
+          </div>
+        </article>
+        <button id="nextButton" class="side-arrow" title="Next ayah" aria-label="Next ayah">&gt;</button>
+      </section>
+
+      <footer class="settings-drawer" data-open="false">
+        <button id="settingsToggle" class="settings-toggle" title="Settings" aria-label="Open settings">Options</button>
+      </footer>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>

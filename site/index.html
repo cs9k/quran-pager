@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Quran Pager is an offline-first desktop Quran reader with a slim always-on-top verse window."
+    />
+    <title>Quran Pager - Offline Quran Reader for Desktop</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Quran Pager home">
+        <span class="brand-mark">&#1602;</span>
+        <span>Quran Pager</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#release">Release</a>
+        <a href="https://github.com/cafer-sahin/quran-pager" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">A small window for a bigger habit</p>
+          <h1>The Quran that is impossible to overlook.</h1>
+          <p class="lede">
+            A slim desktop companion for bite-sized hasanat: one ayah at a time, always within sight,
+            quietly waiting in the corner of your day.
+          </p>
+          <div class="hero-actions" aria-label="Project links">
+            <a class="button primary" href="#demo">Try the preview</a>
+            <a class="button secondary" href="https://github.com/cafer-sahin/quran-pager" rel="noreferrer">View on GitHub</a>
+          </div>
+        </div>
+
+        <aside id="demo" class="demo-wrap" aria-label="Interactive Quran Pager preview">
+          <div class="try-cue" aria-hidden="true">
+            <span class="cue-arrow">&#8631;</span>
+            <span>try it out</span>
+          </div>
+          <div class="app-preview" data-theme="dark">
+          <div class="window-bar">
+            <span class="status-dot"></span>
+            <span>Quran Pager</span>
+            <button class="window-control" type="button" aria-label="Minimize preview">-</button>
+            <button class="window-control close" type="button" aria-label="Close preview">x</button>
+          </div>
+          <div class="selector-row">
+            <span class="select-like">1. Al-Faatihah</span>
+            <select id="demoAyahSelect" class="ayah-select" aria-label="Preview ayah">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+            </select>
+            <span>of 7</span>
+          </div>
+          <div class="progress" aria-hidden="true"><span id="demoProgress"></span></div>
+          <div class="reader-layout">
+            <button id="demoPrevious" class="arrow" type="button" aria-label="Previous ayah">&lt;</button>
+            <article class="verse-card">
+              <p class="ayah-line" lang="ar" dir="rtl">
+                <span id="demoAyahText"></span>
+                <span id="demoNextPreview" class="next-preview"></span>
+              </p>
+              <div class="metadata">
+                <span id="demoMetadata">1:1 - Page 1 - Juz 1 - Hizb 1</span>
+                <button id="demoCopy" type="button">Copy</button>
+              </div>
+            </article>
+            <button id="demoNext" class="arrow" type="button" aria-label="Next ayah">&gt;</button>
+          </div>
+          <div class="preview-footer">
+            <span></span>
+            <div class="preview-actions">
+              <button id="demoThemeToggle" type="button">Light mode</button>
+              <button type="button">Options</button>
+            </div>
+          </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Built for reading, not managing</p>
+          <h2>A quiet companion for desktop use.</h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <h3>Offline first</h3>
+            <p>Loads Quran data from the local app bundle and does not require runtime network calls.</p>
+          </article>
+          <article>
+            <h3>Always on top</h3>
+            <p>A compact Electron window stays available while you work, study, or take notes.</p>
+          </article>
+          <article>
+            <h3>Verse navigation</h3>
+            <p>Move ayah by ayah with selectors, previous and next controls, and keyboard navigation.</p>
+          </article>
+          <article>
+            <h3>Bundled typography</h3>
+            <p>Ships with local QPC Hafs font files and Quran data for consistent Arabic rendering.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="release" class="section release-section">
+        <div class="release-copy">
+          <p class="eyebrow">Launch foundation</p>
+          <h2>Windows first. macOS and Linux later.</h2>
+          <p>
+            Quran Pager is currently an early v0.1 project: small in scope, intentionally focused, and
+            prepared for simple public release once repository hosting and distribution details are finalized.
+          </p>
+        </div>
+        <div class="release-panel">
+          <div class="release-row">
+            <span>Current target</span>
+            <strong>Windows portable x64</strong>
+          </div>
+          <div class="release-row">
+            <span>Later targets</span>
+            <strong>macOS DMG/ZIP, Linux AppImage</strong>
+          </div>
+          <div class="release-row">
+            <span>Project status</span>
+            <strong>v0.1, early and focused</strong>
+          </div>
+          <div class="release-row">
+            <span>Repository</span>
+            <a href="https://github.com/cafer-sahin/quran-pager" rel="noreferrer">Placeholder GitHub link</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Created by Cafer Sahin</span>
+      <a href="https://defi-digital.de" rel="noreferrer">defi digital</a>
+    </footer>
+    <script src="./fatiha-demo.js"></script>
+  </body>
+</html>

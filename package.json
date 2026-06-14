@@ -1,0 +1,62 @@
+{
+  "name": "quran-pager",
+  "productName": "Quran Pager",
+  "version": "0.1.0",
+  "description": "Offline-first always-on-top Quran pager",
+  "main": "src/main.js",
+  "private": true,
+  "author": "Cafer Sahin",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check src/main.js && node --check src/renderer/renderer.js",
+    "build:win": "electron-builder --win portable --x64",
+    "build:linux": "electron-builder --linux AppImage --x64",
+    "build:mac": "electron-builder --mac dmg zip --universal"
+  },
+  "devDependencies": {
+    "electron": "42.4.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.quranpager.app",
+    "productName": "Quran Pager",
+    "asar": true,
+    "files": [
+      "src/**/*",
+      "data/quran_offline.json",
+      "data/UthmanicHafs_V22.woff2",
+      "data/UthmanicHafs_V22.ttf",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "${productName}-${version}-windows-${arch}.${ext}"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Utility",
+      "artifactName": "${productName}-${version}-linux-${arch}.${ext}"
+    },
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "category": "public.app-category.utilities",
+      "artifactName": "${productName}-${version}-mac-${arch}.${ext}"
+    }
+  }
+}
