@@ -1,23 +1,33 @@
 # Release Notes
 
-## Local Windows Portable Build
+## Local Windows Portable Folder/Zip
 
 ```powershell
 .\scripts\package-portable-win.ps1
 ```
+
+This uses the vendored Electron runtime and does not require npm. It creates a portable app folder and zip.
 
 Output:
 
 - `release/Quran Pager-0.1.0-win32-x64-portable/`
 - `release/Quran Pager-0.1.0-win32-x64-portable.zip`
 
-## GitHub Release Build
+## Electron Builder Release Build
 
-The workflow at `.github/workflows/release.yml` builds:
+The workflow at `.github/workflows/release.yml` uses Electron Builder and builds:
 
-- Windows portable x64
+- Windows portable x64 `.exe`
+- Windows installer x64 `.exe`
 - Linux AppImage x64
 - macOS dmg and zip
+
+Locally, after installing Node/npm dependencies, the Windows artifacts can be built with:
+
+```powershell
+npm install
+npm run build:win
+```
 
 Create a release by pushing a tag:
 

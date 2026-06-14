@@ -24,11 +24,11 @@ The setup script vendors the Electron runtime under `vendor/`. Once the runtime 
 .\scripts\package-portable-win.ps1
 ```
 
-This creates a local portable folder and zip in `release/` using the vendored Electron runtime. The GitHub Actions release pipeline uses Electron Builder for the formal release artifact.
+This creates a local portable folder and zip in `release/` using the vendored Electron runtime. The GitHub Actions release pipeline uses Electron Builder for the formal portable `.exe` and installer `.exe` artifacts.
 
 ## Release Pipeline
 
-Push a tag like `v0.1.0` to GitHub to trigger `.github/workflows/release.yml`. The workflow builds a Windows x64 portable executable and uploads it to the GitHub Release.
+Push a tag like `v0.1.0` to GitHub to trigger `.github/workflows/release.yml`. The workflow builds Windows x64 portable and installer executables, then uploads them to the GitHub Release.
 
 ## Landing Page
 
